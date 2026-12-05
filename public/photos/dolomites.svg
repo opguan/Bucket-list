@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="alp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8DAE6"/>
+      <stop offset="55%" stop-color="#F1D9C0"/>
+      <stop offset="100%" stop-color="#E7B796"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#alp)"/>
+  <polygon points="80,380 250,145 410,380" fill="#8C99A3"/>
+  <polygon points="250,145 310,235 270,255 235,215 195,245" fill="#FAF6F0"/>
+  <polygon points="280,390 500,110 720,390" fill="#6F7D87"/>
+  <polygon points="500,110 580,225 535,250 485,195 435,235" fill="#FFFDF9"/>
+  <path d="M0 370 Q220 330 450 370 T800 350 L800 520 L0 520 Z" fill="#4E6853"/>
+  <path d="M0 430 Q260 390 540 430 T800 410 L800 520 L0 520 Z" fill="#354C3A"/>
+  <text x="42" y="482" font-family="Georgia, serif" font-size="22" fill="#F7F1E5" opacity="0.92">DOLOMITES • ALTA VIA 1</text>
+</svg>

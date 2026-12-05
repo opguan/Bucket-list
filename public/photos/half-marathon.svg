@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="runsky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7C9A2"/>
+      <stop offset="55%" stop-color="#F2DFC4"/>
+      <stop offset="100%" stop-color="#B9D0D9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#runsky)"/>
+  <circle cx="640" cy="140" r="52" fill="#FFF4D4"/>
+  <!-- Bridge towers & cables -->
+  <rect x="210" y="130" width="22" height="230" fill="#475866"/>
+  <rect x="540" y="150" width="22" height="210" fill="#475866"/>
+  <path d="M0 320 Q110 250 221 150 Q385 300 551 170 Q670 260 800 300" stroke="#475866" stroke-width="4" fill="none"/>
+  <rect y="330" width="800" height="26" fill="#35424D"/>
+  <rect y="356" width="800" height="164" fill="#6F8A99"/>
+  <text x="42" y="482" font-family="Georgia, serif" font-size="22" fill="#FFF8EE" opacity="0.95">BRIDGE RUN • 14K MORNING CHECK-IN</text>
+</svg>

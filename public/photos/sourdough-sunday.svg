@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <rect width="800" height="520" fill="#EFE6D8"/>
+  <ellipse cx="400" cy="315" rx="230" ry="125" fill="#D5B895"/>
+  <!-- Sourdough boule -->
+  <ellipse cx="400" cy="295" rx="165" ry="105" fill="#C48344"/>
+  <path d="M295 255 Q400 215 505 265" stroke="#F4DFC0" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M325 305 Q400 275 480 315" stroke="#F4DFC0" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <!-- Butter dish -->
+  <rect x="565" y="155" width="110" height="62" rx="14" fill="#FAF6EE" stroke="#C9B9A3" stroke-width="4"/>
+  <rect x="590" y="170" width="60" height="30" rx="6" fill="#F2D078"/>
+  <text x="42" y="482" font-family="Georgia, serif" font-size="22" fill="#6E4E33" opacity="0.9">SUNDAY SOURDOUGH • TABLE FOR 6</text>
+</svg>

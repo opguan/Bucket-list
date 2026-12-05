@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CFDCE0"/>
+      <stop offset="55%" stop-color="#E5E4DC"/>
+      <stop offset="100%" stop-color="#A8B8B0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#mist)"/>
+  <path d="M0 300 Q200 200 430 270 T800 240 L800 390 L0 390 Z" fill="#6A7E75"/>
+  <path d="M0 360 Q280 290 540 350 T800 330 L800 520 L0 520 Z" fill="#465952"/>
+  <!-- Viaduct arches -->
+  <rect y="335" width="800" height="18" fill="#3B3A37"/>
+  <path d="M80 353 L80 440 M180 353 L180 440 M280 353 L280 440 M380 353 L380 440 M480 353 L480 440 M580 353 L580 440 M680 353 L680 440" stroke="#3B3A37" stroke-width="18"/>
+  <text x="42" y="482" font-family="Georgia, serif" font-size="22" fill="#F2EFE8" opacity="0.92">HIGHLANDS SLEEPER • MORNING MIST</text>
+</svg>

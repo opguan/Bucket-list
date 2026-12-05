@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="desert" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6D1A8"/>
+      <stop offset="60%" stop-color="#E59B6D"/>
+      <stop offset="100%" stop-color="#B96548"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#desert)"/>
+  <circle cx="620" cy="140" r="54" fill="#FFF1D0" opacity="0.9"/>
+  <path d="M0 360 Q140 240 310 310 Q480 210 660 320 L800 280 L800 520 L0 520 Z" fill="#8C4B38"/>
+  <path d="M40 520 Q110 330 270 315 Q380 325 430 520 Z" fill="#633327"/>
+  <path d="M430 520 Q530 370 690 360 Q760 365 800 440 L800 520 Z" fill="#4C261E"/>
+  <text x="42" y="482" font-family="Georgia, serif" font-size="22" fill="#FFF3E4" opacity="0.92">BISHOP BOULDERS • GOLDEN HOUR</text>
+</svg>

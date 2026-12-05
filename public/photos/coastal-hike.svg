@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DDE7E0"/>
+      <stop offset="50%" stop-color="#F2D7B6"/>
+      <stop offset="100%" stop-color="#E7B58C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#dawn)"/>
+  <circle cx="240" cy="190" r="56" fill="#FFF8E8" opacity="0.9"/>
+  <path d="M0 320 Q160 220 340 275 T800 240 L800 520 L0 520 Z" fill="#7D9684"/>
+  <path d="M0 365 Q230 270 460 335 T800 315 L800 520 L0 520 Z" fill="#55705D"/>
+  <path d="M0 430 Q300 355 560 415 T800 390 L800 520 L0 520 Z" fill="#354A3B"/>
+  <!-- Trail path -->
+  <path d="M470 520 Q430 445 510 400 T620 340" stroke="#E9D8C0" stroke-width="6" fill="none" stroke-dasharray="10 8" opacity="0.8"/>
+  <text x="42" y="482" font-family="Georgia, serif" font-size="22" fill="#F7F1E5" opacity="0.9">MOUNT TAM • 6:14 AM</text>
+</svg>

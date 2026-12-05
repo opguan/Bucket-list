@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --bg-paper: #faf7f2;
+  --bg-card: #ffffff;
+  --bg-warm: #f3ece1;
+  --ink-primary: #26231f;
+  --ink-secondary: #686056;
+  --accent-terracotta: #c8603c;
+  --accent-sage: #4d6e55;
+  --border-warm: #e8dfd2;
+}
+
+body {
+  background-color: var(--bg-paper);
+  color: var(--ink-primary);
+  font-family: "Segoe UI Variable", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-editorial {
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, Cambria, serif;
+}

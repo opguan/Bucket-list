@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <rect width="800" height="520" fill="#F3EAE0"/>
+  <rect x="0" y="340" width="800" height="180" fill="#DECBB7"/>
+  <!-- Sunbeam -->
+  <polygon points="480,0 760,0 590,520 310,520" fill="#FFF8EC" opacity="0.45"/>
+  <!-- Ceramic mug -->
+  <path d="M230 230 L245 360 Q300 380 355 360 L370 230 Z" fill="#C47457"/>
+  <ellipse cx="300" cy="230" rx="70" ry="18" fill="#8E4E38"/>
+  <path d="M366 260 Q415 265 410 305 Q405 340 358 335" stroke="#C47457" stroke-width="18" fill="none" stroke-linecap="round"/>
+  <!-- Ceramic bowl -->
+  <path d="M445 290 Q535 395 625 290 Z" fill="#6D8471"/>
+  <ellipse cx="535" cy="290" rx="90" ry="20" fill="#8CA38F"/>
+  <ellipse cx="535" cy="292" rx="74" ry="12" fill="#4E6352"/>
+  <text x="42" y="482" font-family="Georgia, serif" font-size="22" fill="#6A4D3B" opacity="0.9">CLAY STUDIO • WEEK 6 GLAZE</text>
+</svg>
